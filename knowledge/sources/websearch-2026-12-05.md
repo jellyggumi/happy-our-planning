@@ -1,7 +1,7 @@
 ---
 source: websearch
 date: 2026-12-05
-fetched: 2026-12-05T09:34:52+09:00
+fetched: 2026-12-06T08:46:42+09:00
 collected: 3
 created: 0
 updated: 0
